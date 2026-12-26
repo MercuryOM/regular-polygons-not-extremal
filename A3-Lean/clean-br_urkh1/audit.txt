@@ -1,0 +1,53 @@
+LEAN Lean (version 4.38.0-rc1, x86_64-w64-windows-gnu, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)
+START python.exe -B -X utf8 genlow.py
+EXIT 0 genlow.log 1.38
+START python.exe -B -X utf8 genup.py
+EXIT 0 genup.log 1.28
+START python.exe -B -X utf8 triggen.py
+EXIT 0 triggen.log 0.06
+REGENERATED identical
+PASS Base 1a10a1b6daf4814893fc3713fc2fb7bbb65f5782e1301e60a2c3dc13d436479d
+PASS LowCheck b28c42b0312f048d36314e489322851c9713ad6431de368fd7691b7e89a933ff
+PASS Geometry 01ae33f8bacb897ca6c1631dba8c81259c251c6962f9bd4d01096d917e7066d7
+PASS Taylor 25d63a4440d2e2de65a786692c61a2715bc4e69ee3e1f14d456a4c0441767354
+PASS Sites 2ecac60ebd80a4f674a32082784c0bcf5c392e45e0ad78bc442e7186f9e60304
+PASS Circle d007b6cfc7593906d011ab13b080688351c081649ecdd87f3704e8fd459360d6
+PASS Price 44cdb656f2deb198fdf5f156e3c9db8f6e9e5b98de42fbedb3d68d3b002dd16a
+PASS Generic a77201e6cfedae50a3321edfb50cf1812d9edab5b96d83a0fe9f4fc2568af789
+PASS Bits0 5f2f011d91bf20350e0455b29221ffdc60e6aaf77fb6876f0fc28a83352ccd1f
+PASS Lower 8203f9ad96d5bcbe902216ef99ce86d8cc76710b8aa663592061645029879d4c
+PASS Bits1 e12381ae870f59f830269810bf8efa33e88d66b702d2300dbcba455c5fed961a
+PASS Bits2 6ebaa25e434b1d9d8031cb96916f7514ecb539b03c0d91807867e533b157b9df
+PASS OrderChord 3fecab98215181e7d8a9db4154b650f2064899ae702aff819610c143e9050da3
+PASS Bits3 14036c753944496571f428ccccc5ae8317ed30323902e515f6ab583b89be5939
+PASS Bits4 996d8c9f100969b8891c6fcaeb8430d340cbd96cc032ed9b3df21756b9879a46
+PASS Layout 75be05cc08de065753de1d646932d594ea1f01faf46e754358ed4a1b19647452
+PASS Bits5 60e81290ec33f631eea74f00e4aa9de1c78c28a28cf3ea899ba0b26e0fd46ad1
+PASS Metric 081333c4699d1da5c6256c40eda9013ed75ac4a3e1c405d41577f21e8cf8f33e
+PASS Boxes e41af1c363798dac1ccc1f7ea008a9d4f82749bd6b9837e048bcaac1f05be246
+PASS Padding 114d169b0a636eb76e6fba4cc2fded009e006afefde9a77c7aa9066c5356666d
+PASS Network 5ea70bfaeaf28422fbaafb178ebeead3d1fe3504f2507cd14e72a9894156a550
+PASS Travel 1924f2e85267474187624828e0720398314085a2cf8482f57d132d697b61b4a6
+PASS Cover0 367306e96edd27aec0c77f821ccb550f50f8febd6c286705b06a65893f2ea070
+PASS Cover1 8996803ae80ae1e471d31ea6052e15c99143e136e71bb93bf0d673b750933c39
+PASS Exclusion e04c7c4395978ca81af6ebc7ca1af12f49954b44f806154d7bfad73bab3d0c52
+PASS Cover4 9c79483729ee1a90b37adfada52d78775a53a5dda4d78caa9f4be3a32597c2b6
+PASS Cover3 47e675841a3cd2c6c4d032eb25508a1529c44b29167d72b197f5fe1453a49540
+PASS Cover2 bd1f509e884191fbe4adf6f90d770c631c02896457302af0918157621b184010
+PASS Middle d3d9124e9b15ab7817f78f9258e64c4643e278809e7e0939fa46f5217a39962e
+PASS Cover5 80cd6a0da0167e3bdca8a78150d97985d5164d412015952bd267f2e3a7df6dad
+PASS SoundBox 6ba76904a65e7aeb6339683cffcf47be84e8e0df6c2e88b1b580ff04a71ace2f
+PASS Short ba1041ee50c6efa2332360af219a862d83b95b76d01e22ea541293bc29ac3d99
+PASS Whole 351c811dc2aa75335c247c301db1e014e619d5f13283abfc55d0bace33a0f9c3
+PASS Upper a502a2ed558f6102f09970d4fbd94a8d83630869827dbb574e602251f3ffe379
+PASS Result 22bbfe5ddcdf4893ba001cc8547f53d31f6aed9be5f3b11091a84080eab651c5
+CLEAN BUILD 35 modules
+START leanexport.exe Result -- A3.L.impossible A3.L.simpleZ A3.U.farOK A3.U.regularSimple A3.U.regularUpper A3.asymptotic_separation A3.conjecture73_false A3.lower36 A3.lower_tail A3.no_subsequence A3.refutation A3.regular_limsup A3.separation A3.upper_tail
+EXIT 0 proof.ndjson 7.42
+EXPORT {'exporter': {'name': 'lean4export', 'version': '3.2.0'}, 'format': {'version': '3.2.0'}, 'lean': {'githash': '4b0b4e960f459d46bcc702df65fcda065cba602f', 'version': '4.38.0-rc1'}} 185785543 21035a96f795ee26dfc1b07938315de70f391412fcbdb9a59ff840bb03d4de11
+ROOTS ['A3.L.impossible', 'A3.L.simpleZ', 'A3.U.farOK', 'A3.U.regularSimple', 'A3.U.regularUpper', 'A3.asymptotic_separation', 'A3.conjecture73_false', 'A3.lower36', 'A3.lower_tail', 'A3.no_subsequence', 'A3.refutation', 'A3.regular_limsup', 'A3.separation', 'A3.upper_tail'] AXIOMS ['Classical.choice', 'Quot.sound', 'propext'] LOCAL 18470
+START leanchecker.exe --from-export proof.ndjson
+START leanchecker-paranoid.exe --from-export proof.ndjson
+EXIT 0 leanchecker.log 47.27
+EXIT 0 leanchecker-paranoid.log 60.08
+PASS clean-br_urkh1

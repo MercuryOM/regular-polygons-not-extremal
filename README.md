@@ -1,5 +1,31 @@
 # Regular polygons are not extremal for minimum-dilation triangulations
 
+**MercuryOM · v1.1 · Lean 4 proof**
+
+The new proof separates regular polygons from the worst case using a 35-point witness. The limiting upper bound 1.44529 for regular polygons is below the witness value, which exceeds 1.44530. The separation holds for n ≥ 2,000,000. This is a counterexample to JoCG Conjecture 7.3, not an exact worst-case dilation formula. See Result.lean.
+
+## Formal verification
+
+[Proof directory](Lean-v1.1/) · 33 Lean files. The Lean sources match the audited snapshot byte for byte. The Windows build helper defaults to a local package directory. For replay use Windows, elan with the pinned toolchain, Python 3 with assertions enabled, and PowerShell from this directory:
+
+    cd Lean-v1.1
+    lake update
+    lake exe cache get
+    $env:A3_PACKAGES = (Resolve-Path .lake/packages).Path
+    python -X utf8 -B audit.py
+
+The project audit rebuilt local modules against cached mathlib, examined theorem statements and axiom dependencies, and replayed exports with leanchecker, con-leche and con-ron. Only the standard axioms propext, Classical.choice and Quot.sound were allowed. The bundled driver does not necessarily run every independent check. The audit does not establish novelty or constitute peer review.
+
+AI systems assisted research, proof writing, implementation and checking. Original work © MercuryOM. All rights reserved. Third-party dependencies retain their own terms.
+
+---
+
+## Historical notes for the previous release
+
+The status, scripts and checksums described below refer to the earlier version only.
+
+Regular polygons are not extremal for minimum-dilation triangulations
+
 **MercuryOM · Research preprint and Lean 4 sources · 26 December 2026**
 
 We refute [Conjecture 7.3 of Fekete, Keldenich and Perk](https://doi.org/10.20382/jocg.v17i2a1) ([preprint, Conjecture 8](https://arxiv.org/pdf/2502.18189#page=27)). The conjecture identifies the worst minimum dilation over planar point sets with the asymptotic value for regular polygons.
